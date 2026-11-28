@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Đào Lâm Nhật Huy</title>
+  <script>document.documentElement.classList.add("is-entering");setTimeout(function(){document.documentElement.classList.remove("is-entering")},4000);</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body class="page">
+  <!-- NỀN giống trang chủ -->
+  <div class="scene" aria-hidden="true">
+    <canvas id="bg"></canvas>
+    <div class="beams">
+      <span class="beam b1"></span><span class="beam b2"></span><span class="beam b3"></span><span class="beam b4"></span><span class="beam b5"></span>
+    </div>
+    <div class="frame-shadow"><span class="bar v"></span><span class="bar h1"></span><span class="bar h2"></span></div>
+    <div class="dust"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <header class="topbar">
+    <nav class="navglass" aria-label="Điều hướng chính">
+    <a href="index.html" data-i18n="nav_home">Home</a>
+    <a href="about.html" aria-current="page" data-i18n="nav_about">About</a>
+    <a href="projects.html" data-i18n="nav_projects">Projects</a>
+    <a href="skills.html" data-i18n="nav_skills">Skills</a>
+    <a href="resume.html" data-i18n="nav_resume">Resume</a>
+    <a href="contact.html" data-i18n="nav_contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="phero split" id="top"><div class="wrap">
+      <div>
+        <p class="kicker rv">về mình · about</p>
+        <h1 class="big rv" style="--d:.1s">Xin chào</h1>
+        <p class="lead rv" style="--d:.2s">Mình là Đào Lâm Nhật Huy, sinh viên năm 2 ngành Công nghệ thông tin tại Đại học Lạc Hồng.</p>
+      </div>
+      <div class="rv" style="--d:.25s"><div data-drift=".07">
+        <figure class="portrait portrait--fade">
+          <img src="images/portrait.jpg" alt="Chân dung Đào Lâm Nhật Huy" onerror="this.parentElement.classList.add('empty'); this.remove();">
+          <figcaption class="placeholder">Thêm ảnh chân dung<br><small>images/portrait.jpg</small></figcaption>
+        </figure>
+      </div></div>
+    </div><span class="cue" aria-hidden="true"></span></section>
+
+    <section class="sec"><div class="wrap">
+      <p class="kicker rv">giới thiệu</p>
+      <p class="words">Mình thích hiểu dữ liệu đi qua một hệ thống như thế nào, nên Mạng máy tính là môn mình học tốt nhất. Mình muốn biến những gì học được thành sản phẩm chạy thật, và làm điều đó cùng một đội nhóm tốt.</p>
+    </div></section>
+
+    <section class="sec"><div class="wrap">
+      <p class="kicker rv">giá trị</p>
+      <h2 class="title rv">Ba điều mình giữ.</h2>
+      <div class="stack">
+        <article class="g scard solo" style="--i:0"><div>
+          <p class="num">01</p><h3>Lãnh đạo</h3>
+          <p>Là trưởng nhóm website quản lý học tập, mình học cách chia việc, giữ tiến độ và kết nối năm người về cùng một sản phẩm.</p>
+        </div></article>
+        <article class="g scard solo" style="--i:1"><div>
+          <p class="num">02</p><h3>Nhân văn</h3>
+          <p>Công nghệ là để phục vụ con người. Mình ưu tiên giao diện dễ dùng và làm việc cùng nhau thay vì làm một mình.</p>
+        </div></article>
+        <article class="g scard solo" style="--i:2"><div>
+          <p class="num">03</p><h3>Chính trực</h3>
+          <p>Nói đúng việc mình đã làm, ghi rõ phần của mình trong dự án nhóm, và nhận phần chưa tốt để sửa.</p>
+        </div></article>
+      </div>
+    </div></section>
+
+    <section class="sec"><div class="wrap">
+      <p class="kicker rv">thông tin nhanh</p>
+      <div class="facts">
+        <div class="g fact rv"><small>Trường</small><b>Đại học Lạc Hồng</b></div>
+        <div class="g fact rv" style="--d:.08s"><small>Ngành</small><b>Công nghệ thông tin</b></div>
+        <div class="g fact rv" style="--d:.16s"><small>Hiện tại</small><b>Sinh viên năm 2 · lớp 25CT114</b></div>
+        <div class="g fact rv" style="--d:.24s"><small>Môn mạnh nhất</small><b>Mạng máy tính</b></div>
+      </div>
+    </div></section>
+
+    <section class="sec"><div class="wrap">
+      <p class="kicker rv">châm ngôn</p>
+      <p class="quote rv">Có công mài sắt, có ngày nên kim.</p>
+      <p class="quote rv">Đi một ngày đàng, học một sàng khôn.</p>
+      <p class="quote rv">Talk is cheap. Show me the code.<small>Linus Torvalds</small></p>
+    </div></section>
+
+    <section class="next"><div class="wrap">
+      <p class="kicker rv">tiếp theo</p>
+      <a class="rv" href="projects.html" style="--d:.1s">Xem dự án <span>→</span></a>
+    </div></section>
+  </main>
+
+  <footer class="pfoot g">
+    <div><b>Nhật Huy</b><br><small>Sinh viên Công nghệ thông tin · Đại học Lạc Hồng</small></div>
+    <nav aria-label="Liên kết cuối trang">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a>
+    </nav>
+    <div><small>© 2026 Đào Lâm Nhật Huy</small><br><a href="#top" data-top>Về đầu trang ↑</a></div>
+  </footer>
+
+  <script src="js/bg.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/page.js"></script>
+</body>
+
+</html>

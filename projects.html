@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Đào Lâm Nhật Huy</title>
+  <script>document.documentElement.classList.add("is-entering");setTimeout(function(){document.documentElement.classList.remove("is-entering")},4000);</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body class="page">
+  <!-- NỀN giống trang chủ -->
+  <div class="scene" aria-hidden="true">
+    <canvas id="bg"></canvas>
+    <div class="beams">
+      <span class="beam b1"></span><span class="beam b2"></span><span class="beam b3"></span><span class="beam b4"></span><span class="beam b5"></span>
+    </div>
+    <div class="frame-shadow"><span class="bar v"></span><span class="bar h1"></span><span class="bar h2"></span></div>
+    <div class="dust"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <header class="topbar">
+    <nav class="navglass" aria-label="Điều hướng chính">
+    <a href="index.html" data-i18n="nav_home">Home</a>
+    <a href="about.html" data-i18n="nav_about">About</a>
+    <a href="projects.html" aria-current="page" data-i18n="nav_projects">Projects</a>
+    <a href="skills.html" data-i18n="nav_skills">Skills</a>
+    <a href="resume.html" data-i18n="nav_resume">Resume</a>
+    <a href="contact.html" data-i18n="nav_contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="phero" id="top"><div class="wrap">
+      <p class="kicker rv">dự án · projects</p>
+      <h1 class="big rv" style="--d:.1s">Dự án</h1>
+      <p class="lead rv" style="--d:.2s">Những sản phẩm mình đã làm cùng nhóm. Mỗi dự án kể theo bốn bước: vấn đề, quá trình, giải pháp và kết quả.</p>
+    </div><span class="cue" aria-hidden="true"></span></section>
+
+    <section class="sec"><div class="wrap"><div class="stack">
+        <article class="g scard" style="--i:0">
+          <div>
+            <p class="num">01</p>
+            <h3>Website quản lý học tập</h3>
+            <div><span class="badge">Nhóm 5 người</span><span class="badge">Trưởng nhóm</span><span class="badge">HTML · CSS · JavaScript</span></div>
+            <div class="case"><div><h4>Vấn đề</h4><p>Sinh viên cần một nơi gọn để theo dõi việc học cá nhân.</p></div><div><h4>Quá trình</h4><p>Chia việc cho năm thành viên: đăng nhập, Dashboard, hồ sơ, trang chủ, tổng hợp và căn chỉnh giao diện.</p></div><div><h4>Giải pháp</h4><p>Website nhiều trang chạy trên GitHub Pages. Mình viết trang chủ, trang thông tin cá nhân và thuyết trình dự án.</p></div><div><h4>Kết quả</h4><p><span class="todo">[bổ sung]</span></p></div></div>
+            <p style="margin-top:18px"><a class="btn" href="https://huycodm-ship-it.github.io/quan-ly-hoc-tap/home.html" target="_blank" rel="noopener">Xem website <span>↗</span></a> </p>
+          </div>
+          <div class="shot"><img src="images/project-quanly.jpg" alt="" onerror="this.remove()"><span>Ảnh bìa dự án<br><small>images/project-quanly.jpg</small></span></div>
+        </article>
+        <article class="g scard" style="--i:1">
+          <div>
+            <p class="num">02</p>
+            <h3>Giải mã mê cung</h3>
+            <div><span class="badge">Môn Cấu trúc dữ liệu và giải thuật</span><span class="badge">Nhóm 3 người · đóng góp 30%</span><span class="badge">Python</span></div>
+            <div class="case"><div><h4>Vấn đề</h4><p>Tìm đường đi từ điểm đầu đến điểm cuối trong một mê cung.</p></div><div><h4>Quá trình</h4><p>Viết bộ sinh mê cung, các thuật toán BFS, DFS lặp và DFS đệ quy, phần hiển thị, benchmark và kiểm thử.</p></div><div><h4>Giải pháp</h4><p>So sánh các thuật toán tìm đường trên cùng một bộ mê cung.</p></div><div><h4>Kết quả</h4><p><span class="todo">[bổ sung]</span></p></div></div>
+            <p style="margin-top:18px"><a class="btn" href="https://github.com/tranminhhuy03082007-cell/Gi-i-m-m-cung" target="_blank" rel="noopener">Mã nguồn GitHub <span>↗</span></a> </p>
+          </div>
+          <div class="shot"><img src="images/project-mecung.jpg" alt="" onerror="this.remove()"><span>Ảnh mê cung được giải<br><small>images/project-mecung.jpg</small></span></div>
+        </article>
+        <article class="g scard" style="--i:2">
+          <div>
+            <p class="num">03</p>
+            <h3>Báo cáo cơ sở dữ liệu</h3>
+            <div><span class="badge">Môn Hệ quản trị cơ sở dữ liệu</span><span class="badge">Nhóm · đề tài 13</span><span class="badge">SQL Server</span></div>
+            <div class="case"><div><h4>Vấn đề</h4><p><span class="todo">[bổ sung]</span></p></div><div><h4>Quá trình</h4><p>Thiết kế và cài đặt cơ sở dữ liệu trên SQL Server theo đúng giáo trình của giảng viên.</p></div><div><h4>Giải pháp</h4><p><span class="todo">[bổ sung]</span></p></div><div><h4>Kết quả</h4><p><span class="todo">[bổ sung]</span></p></div></div>
+            <p style="margin-top:18px"></p>
+          </div>
+          <div class="shot"><img src="images/project-csdl.jpg" alt="" onerror="this.remove()"><span>Ảnh sơ đồ cơ sở dữ liệu<br><small>images/project-csdl.jpg</small></span></div>
+        </article>
+    </div></div></section>
+
+    <section class="next"><div class="wrap">
+      <p class="kicker rv">tiếp theo</p>
+      <a class="rv" href="skills.html" style="--d:.1s">Kỹ năng <span>→</span></a>
+    </div></section>
+  </main>
+
+  <footer class="pfoot g">
+    <div><b>Nhật Huy</b><br><small>Sinh viên Công nghệ thông tin · Đại học Lạc Hồng</small></div>
+    <nav aria-label="Liên kết cuối trang">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a>
+    </nav>
+    <div><small>© 2026 Đào Lâm Nhật Huy</small><br><a href="#top" data-top>Về đầu trang ↑</a></div>
+  </footer>
+
+  <script src="js/bg.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/page.js"></script>
+</body>
+
+</html>

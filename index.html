@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đào Lâm Nhật Huy | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Be+Vietnam+Pro:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body>
+  <!-- NỀN: ánh sáng cửa sổ + bóng khung cửa (chỉnh trong style.css) -->
+  <div class="scene" aria-hidden="true">
+    <canvas id="bg"></canvas>
+    <div class="beams">
+      <span class="beam b1"></span>
+      <span class="beam b2"></span>
+      <span class="beam b3"></span>
+      <span class="beam b4"></span>
+      <span class="beam b5"></span>
+    </div>
+    <div class="frame-shadow">
+      <span class="bar v"></span>
+      <span class="bar h1"></span>
+      <span class="bar h2"></span>
+    </div>
+    <div class="dust"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <header class="topbar">
+  <nav class="navglass" aria-label="Điều hướng chính">
+    <a href="index.html" aria-current="page" data-i18n="nav_home">Home</a>
+    <a href="about.html" data-i18n="nav_about">About</a>
+    <a href="projects.html" data-i18n="nav_projects">Projects</a>
+    <a href="skills.html" data-i18n="nav_skills">Skills</a>
+    <a href="resume.html" data-i18n="nav_resume">Resume</a>
+    <a href="contact.html" data-i18n="nav_contact">Contact</a>
+  </nav>
+
+</header>
+
+  <main class="hero">
+    <!-- Ô KÍNH CHỨA TÊN -->
+    <section class="glass" aria-label="Giới thiệu">
+      <span class="glass-shine" aria-hidden="true"></span>
+      <span class="spark s1" aria-hidden="true"></span>
+      <span class="spark s2" aria-hidden="true"></span>
+      <span class="spark s3" aria-hidden="true"></span>
+      <span class="spark s4" aria-hidden="true"></span>
+      <span class="spark s5" aria-hidden="true"></span>
+      <span class="spark s6" aria-hidden="true"></span>
+      <h1 class="name">
+        <span>Đào Lâm</span>
+        <span>
+          <img class="sword" src="images/sword.png" alt="" aria-hidden="true" onerror="this.remove();">
+          Nhật Huy
+        </span>
+      </h1>
+      <p class="tagline" data-i18n="tag1">Sinh viên Công nghệ thông tin · Đại học Lạc Hồng</p>
+      <p class="tagline" data-i18n="tag2">Là sinh viên năm 2, lớp 25CT114</p>
+      <p class="tagline" data-i18n="tag3">Lãnh đạo - Nhân văn - Chính trực</p>
+    </section>
+    <!--
+      KHUNG ẢNH CHÂN DUNG
+      1) Bỏ ảnh của bạn vào thư mục images/ và đặt tên portrait.jpg (hoặc .png).
+      2) Chọn kiểu hiển thị bằng class của thẻ figure:
+           portrait--fade    : ảnh có nền, mờ dần từ viền vào trong (có khung mảnh)
+           portrait--cutout  : ảnh đã xóa nền (PNG trong suốt), mờ dần ở chân và hai bên
+    -->
+    <figure class="portrait portrait--fade">
+      <img src="images/portrait.jpg" alt="Chân dung Đào Lâm Nhật Huy"
+        onerror="this.parentElement.classList.add('empty'); this.remove();">
+      <figcaption class="placeholder">Thêm ảnh chân dung<br><small>images/portrait.jpg</small></figcaption>
+    </figure>
+
+  </main>
+<script src="js/bg.js"></script>
+<script src="js/lang.js"></script>
+<script src="js/page.js"></script>
+
+</body>
+
+
+</html>

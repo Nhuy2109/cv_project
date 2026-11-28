@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Đào Lâm Nhật Huy</title>
+  <script>document.documentElement.classList.add("is-entering");setTimeout(function(){document.documentElement.classList.remove("is-entering")},4000);</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body class="page">
+  <!-- NỀN giống trang chủ -->
+  <div class="scene" aria-hidden="true">
+    <canvas id="bg"></canvas>
+    <div class="beams">
+      <span class="beam b1"></span><span class="beam b2"></span><span class="beam b3"></span><span class="beam b4"></span><span class="beam b5"></span>
+    </div>
+    <div class="frame-shadow"><span class="bar v"></span><span class="bar h1"></span><span class="bar h2"></span></div>
+    <div class="dust"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <header class="topbar">
+    <nav class="navglass" aria-label="Điều hướng chính">
+    <a href="index.html" data-i18n="nav_home">Home</a>
+    <a href="about.html" data-i18n="nav_about">About</a>
+    <a href="projects.html" data-i18n="nav_projects">Projects</a>
+    <a href="skills.html" data-i18n="nav_skills">Skills</a>
+    <a href="resume.html" data-i18n="nav_resume">Resume</a>
+    <a href="contact.html" aria-current="page" data-i18n="nav_contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="phero" id="top"><div class="wrap">
+      <p class="kicker rv">liên hệ · contact</p>
+      <h1 class="big rv" style="--d:.1s">Cùng bắt đầu</h1>
+      <p class="lead rv" style="--d:.2s">Nếu bạn muốn trao đổi về thực tập hoặc dự án, cứ nhắn cho mình.</p>
+    </div><span class="cue" aria-hidden="true"></span></section>
+
+    <section class="sec"><div class="wrap cgrid">
+      <div class="g cinfo rv"><dl>
+        <div><dt>Email</dt><dd><span class="todo">[email của bạn]</span></dd></div>
+        <div><dt>Điện thoại</dt><dd><span class="todo">[số điện thoại]</span></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/huycodm-ship-it" target="_blank" rel="noopener">github.com/huycodm-ship-it</a></dd></div>
+        <div><dt>Trường</dt><dd>Đại học Lạc Hồng</dd></div>
+      </dl></div>
+      <form class="g rv" id="cform" style="--d:.12s">
+        <label>Họ tên<input name="name" required autocomplete="name"></label>
+        <label>Email của bạn<input name="email" type="email" required autocomplete="email"></label>
+        <label>Nội dung<textarea name="msg" rows="5" required></textarea></label>
+        <p><button class="btn dark" type="submit">Gửi tin nhắn <span>→</span></button></p>
+        <p class="note" id="cnote" role="status"></p>
+      </form>
+    </div></section>
+
+    <section class="next"><div class="wrap">
+      <p class="kicker rv">tiếp theo</p>
+      <a class="rv" href="index.html" style="--d:.1s">Về trang chủ <span>→</span></a>
+    </div></section>
+  </main>
+
+  <footer class="pfoot g">
+    <div><b>Nhật Huy</b><br><small>Sinh viên Công nghệ thông tin · Đại học Lạc Hồng</small></div>
+    <nav aria-label="Liên kết cuối trang">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a>
+    </nav>
+    <div><small>© 2026 Đào Lâm Nhật Huy</small><br><a href="#top" data-top>Về đầu trang ↑</a></div>
+  </footer>
+
+  <script src="js/bg.js"></script>
+  <script src="js/lang.js"></script>
+  <script src="js/page.js"></script>
+  <script>
+    /* Điền email nhận thư vào đây để nút Gửi mở ứng dụng mail của người xem */
+    var CONTACT_EMAIL = "";
+    document.getElementById("cform").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var f = e.target, note = document.getElementById("cnote");
+      if (!CONTACT_EMAIL) { note.textContent = "Biểu mẫu chưa gắn email nhận thư. Hãy điền CONTACT_EMAIL ở cuối contact.html."; return; }
+      var body = encodeURIComponent(f.msg.value + "\n\n" + f.name.value + " (" + f.email.value + ")");
+      location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Liên hệ từ portfolio") + "&body=" + body;
+    });
+  </script>
+</body>
+
+</html>
